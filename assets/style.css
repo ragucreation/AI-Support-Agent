@@ -1,0 +1,96 @@
+/* Premium AI Support Agent Styling */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+:root {
+    --primary: #6366f1;
+    --primary-hover: #4f46e5;
+    --bg-dark: #0f172a;
+    --card-bg: rgba(30, 41, 59, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+}
+
+.stApp {
+    background: radial-gradient(circle at top right, #1e1b4b, #0f172a);
+    font-family: 'Inter', sans-serif;
+    color: var(--text-main);
+}
+
+/* Glassmorphism Cards */
+div[data-testid="stVerticalBlock"] > div:has(div.stMarkdown) {
+    background: var(--card-bg);
+    backdrop-filter: blur(12px);
+    border-radius: 16px;
+    padding: 1.5rem;
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    margin-bottom: 1rem;
+    transition: transform 0.2s ease;
+}
+
+div[data-testid="stVerticalBlock"] > div:has(div.stMarkdown):hover {
+    transform: translateY(-2px);
+}
+
+/* Custom Metrics */
+[data-testid="stMetricValue"] {
+    font-weight: 700;
+    color: var(--primary);
+}
+
+/* Sidebar Styling */
+section[data-testid="stSidebar"] {
+    background-color: rgba(15, 23, 42, 0.5);
+    border-right: 1px solid var(--glass-border);
+}
+
+/* Buttons */
+.stButton > button {
+    background: linear-gradient(135deg, var(--primary) 0%, #a855f7 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 0.6rem 1.5rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.stButton > button:hover {
+    box-shadow: 0 0 20px rgba(99, 102, 241, 0.4);
+    transform: scale(1.02);
+}
+
+/* Status Badges */
+.status-badge {
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.status-critical { background: #fee2e2; color: #991b1b; }
+.status-medium { background: #fef9c3; color: #854d0e; }
+.status-low { background: #dcfce7; color: #166534; }
+
+/* Chat History */
+.chat-bubble {
+    padding: 12px 16px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    max-width: 85%;
+}
+
+.user-bubble {
+    background: rgba(99, 102, 241, 0.2);
+    align-self: flex-end;
+    margin-left: auto;
+    border-right: 3px solid var(--primary);
+}
+
+.ai-bubble {
+    background: rgba(255, 255, 255, 0.05);
+    border-left: 3px solid #a855f7;
+}

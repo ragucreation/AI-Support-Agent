@@ -1,0 +1,21 @@
+# Technical Support FAQ - CloudSync Pro
+
+Q: How do I fix "Sync Error 404"?
+A: Sync Error 404 occurs when the local cache is out of sync with the server. 
+1. Open Settings.
+2. Go to Advanced.
+3. Click "Clear Local Cache".
+4. Restart the application.
+
+Q: What are the system requirements?
+A: CloudSync Pro requires:
+- Windows 10 or later / macOS 12 or later.
+- 8GB RAM minimum.
+- 500MB free disk space.
+- Stable internet connection.
+
+Q: How to handle "Permission Denied" errors?
+A: This usually happens when the app doesn't have read/write access to the sync folder.
+1. Right-click the sync folder.
+2. Select Properties > Security.
+3. Ensure your user account has "Full Control" permissions.

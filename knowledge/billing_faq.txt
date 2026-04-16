@@ -1,0 +1,14 @@
+# Billing & Subscription FAQ
+
+Q: How do I cancel my subscription?
+A: To cancel your subscription:
+1. Log in to your Billing Portal at billing.cloudsync.com.
+2. Navigate to "My Plan".
+3. Click "Cancel Subscription".
+4. Follow the prompts to confirm.
+
+Q: When will I be charged?
+A: We charge at the beginning of each billing cycle (monthly or annually). You can view your next billing date in the Billing Portal.
+
+Q: Do you offer refunds?
+A: We offer a 14-day money-back guarantee for first-time purchases. Please contact billing@cloudsync.com to process a refund.
